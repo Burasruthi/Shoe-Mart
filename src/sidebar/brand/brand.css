@@ -1,0 +1,23 @@
+.brand-details{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.brand{
+    margin: 25px;
+    border-radius: 5px;
+    background-color: rgba(156, 148, 148, 0.224);
+}
+.brand h3{
+    padding: 10px;
+}
+.brand span{
+    margin-left: 10px;
+    padding-left: 10px;
+    font-size: 13px;
+}
+.brand p{
+    margin: 5px 20px 10px 5px;
+    font-size: 13px;
+}
+

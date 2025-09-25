@@ -1,0 +1,19 @@
+.price-details{
+    display: flex;
+    margin: 10px;
+    gap: 10px;
+    cursor: pointer;
+}
+.price{
+    background-color: rgba(156, 148, 148, 0.224);
+    margin: 25px;
+    border-radius: 5px;
+    padding: 10px;
+}
+.price h3{
+    padding: 10px;
+}
+.price-details input[type="text"] {
+    padding: 10px;
+   
+}

@@ -1,0 +1,26 @@
+.navbar{
+    height: 60px;
+    background-color: rgba(128, 128, 128, 0.514);
+    display: flex;
+    justify-content: space-evenly;
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 20px;
+
+}
+.nav-left img{
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+}
+.navbar input[type="text"]{
+    padding: 5px;
+    width: 20%;
+    margin-left: 40%;
+    margin: 10px 0 10px 0;
+    border-radius: 5px;
+  
+}
